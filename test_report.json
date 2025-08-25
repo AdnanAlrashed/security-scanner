@@ -1,0 +1,21 @@
+{
+  "scan_date": "2025-08-25T01:11:29.870054",
+  "results": {
+    "docker_scan": {
+      "vulnerabilities": []
+    },
+    "python_scan": {
+      "vulnerabilities": []
+    },
+    "config_scan": {
+      "vulnerabilities": []
+    }
+  },
+  "summary": {
+    "total_vulnerabilities": 0,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  }
+}
